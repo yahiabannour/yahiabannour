@@ -10,6 +10,7 @@
 ## 🔥 What I Do
 
 - Pose estimation & computer vision with MediaPipe and OpenCV  
+- Machine learning with scikit-learn (regression, random forest, gradient boosting)  
 - Embedded systems on the Raspberry Pi (GPIO, camera, systemd)  
 - Desktop applications in Python (Tkinter) and Java (JavaFX)  
 - Android apps in Kotlin with Jetpack Compose and Clean Architecture  
@@ -89,6 +90,7 @@
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
 ![MediaPipe](https://img.shields.io/badge/mediapipe-0097A7?style=for-the-badge&logo=google&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/opencv-%235C3EE8.svg?style=for-the-badge&logo=opencv&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
@@ -133,6 +135,7 @@ Email: yahiabannour@outlook.fr
 ### 🔥 Was ich mache
 
 - Posenerkennung & Computer Vision mit MediaPipe und OpenCV  
+- Machine Learning mit scikit-learn (Regression, Random Forest, Gradient Boosting)  
 - Eingebettete Systeme auf dem Raspberry Pi (GPIO, Kamera, systemd)  
 - Desktop-Anwendungen in Python (Tkinter) und Java (JavaFX)  
 - Android-Apps in Kotlin mit Jetpack Compose und Clean Architecture  
