@@ -11,6 +11,7 @@
 
 - Pose estimation & computer vision with MediaPipe and OpenCV  
 - Machine learning with scikit-learn (regression, random forest, gradient boosting)  
+- Database management systems (DBMS): relational with MySQL and NoSQL with MongoDB  
 - Embedded systems on the Raspberry Pi (GPIO, camera, systemd)  
 - Desktop applications in Python (Tkinter) and Java (JavaFX)  
 - Android apps in Kotlin with Jetpack Compose and Clean Architecture  
@@ -80,6 +81,7 @@
 ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
 ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
 ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge)
 ![Assembly (8051)](https://img.shields.io/badge/Assembly%20%288051%29-525252?style=for-the-badge&logo=intel&logoColor=white)
 ![VBA](https://img.shields.io/badge/VBA-217346?style=for-the-badge)
@@ -136,6 +138,7 @@ Email: yahiabannour@outlook.fr
 
 - Posenerkennung & Computer Vision mit MediaPipe und OpenCV  
 - Machine Learning mit scikit-learn (Regression, Random Forest, Gradient Boosting)  
+- Datenbankmanagementsysteme (DBMS): relational mit MySQL und NoSQL mit MongoDB  
 - Eingebettete Systeme auf dem Raspberry Pi (GPIO, Kamera, systemd)  
 - Desktop-Anwendungen in Python (Tkinter) und Java (JavaFX)  
 - Android-Apps in Kotlin mit Jetpack Compose und Clean Architecture  
