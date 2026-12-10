@@ -111,7 +111,7 @@
 ## 📈 Currently Working On
 
 - 📱 Testing the DigiMob Android app on the hospital tablet
-- 🔎 Looking for an internship and a bachelor thesis in AI, Computer Vision or Embedded Systems
+- 🔎 Looking for a bachelor thesis in AI, Machine Learning or Computer Vision (from February 2027)
 
 ---
 
@@ -155,7 +155,7 @@ Email: yahiabannour@outlook.fr
 ### 📈 Aktuell arbeite ich an
 
 - 📱 Test der DigiMob-Android-App auf dem Klinik-Tablet
-- 🔎 Suche nach einem Praktikum und einer Bachelorarbeit in KI, Computer Vision oder eingebetteten Systemen
+- 🔎 Suche nach einer Bachelorarbeit in KI, Machine Learning oder Computer Vision (ab Februar 2027)
 
 ### 📫 Kontakt
 
