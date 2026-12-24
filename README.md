@@ -2,7 +2,7 @@
 
 🎓 Electrical Engineering & Information Technology Student – specialisation in Computer Engineering
 (Ingenieurinformatik), Hochschule Hannover  
-🤖 Focused on Machine Learning, Computer Vision & Embedded Systems – especially interested in Deep Learning  
+🤖 Focused on AI, Computer Vision & Embedded Systems – especially interested in Deep Learning  
 🚀 Building intelligent systems – from embedded hardware to desktop and mobile apps  
 
 ---
@@ -145,7 +145,7 @@ Email: yahiabannour@outlook.fr
 ## Hallo, ich bin Yahia Bannour 👋
 
 🎓 Student der Elektrotechnik und Informationstechnik, Vertiefung Ingenieurinformatik – Hochschule Hannover  
-🤖 Schwerpunkte: Machine Learning, Computer Vision & eingebettete Systeme – besonderes Interesse an Deep Learning  
+🤖 Schwerpunkte: KI, Computer Vision & eingebettete Systeme – besonderes Interesse an Deep Learning  
 🚀 Ich baue intelligente Systeme – von eingebetteter Hardware bis zu Desktop- und Mobile-Apps  
 
 ### 🔥 Was ich mache
