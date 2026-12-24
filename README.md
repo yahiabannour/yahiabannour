@@ -2,7 +2,7 @@
 
 🎓 Electrical Engineering & Information Technology Student – specialisation in Computer Engineering
 (Ingenieurinformatik), Hochschule Hannover  
-🤖 Focused on AI, Computer Vision & Embedded Systems  
+🤖 Focused on Machine Learning, Computer Vision & Embedded Systems – especially interested in Deep Learning  
 🚀 Building intelligent systems – from embedded hardware to desktop and mobile apps  
 
 ---
@@ -10,7 +10,7 @@
 ## 🔥 What I Do
 
 - Pose estimation & computer vision with MediaPipe and OpenCV  
-- Machine learning with scikit-learn (regression, random forest, gradient boosting)  
+- Machine learning with scikit-learn and pandas (regression, random forest, gradient boosting)  
 - Database management systems (DBMS): relational with MySQL and NoSQL with MongoDB  
 - Embedded systems on the Raspberry Pi (GPIO, camera, systemd)  
 - Desktop applications in Python (Tkinter) and Java (JavaFX)  
@@ -33,6 +33,18 @@
 - Over 360 automated tests – system tests replay 76 real recordings and prove both apps count the same
 
 🔗 Repo: https://github.com/yahiabannour/digimob · 📱 Android app: https://github.com/yahiabannour/digimob/tree/main/android
+
+---
+
+### ⚡ Day-Ahead Electricity Price Prediction
+> Python + pandas + scikit-learn + Jupyter
+
+- Predicts the next day's 24 hourly electricity prices for Germany/Luxembourg before the auction
+- Average error of 15.3 €/MWh on the unseen year 2025 – 53% better than the simple rule "same hour last week"
+- Residual load (grid load minus wind and solar) as the key feature, everything in one scikit-learn pipeline
+- Time-ordered cross-validation; compared Ridge, random forest, gradient boosting and an ensemble
+
+🔗 Repo: https://github.com/yahiabannour/day-ahead-price-prediction
 
 ---
 
@@ -67,6 +79,7 @@
 - 2D, parametric, Bode and 3D plots
 - Curve analysis: derivatives, roots, extrema and inflection points
 - GUI and config-file mode
+- Team project with [Firas Mannai](https://github.com/FirasMannai)
 
 🔗 Repo: https://github.com/yahiabannour/python-function-plotter
 
@@ -93,8 +106,10 @@
 ![MediaPipe](https://img.shields.io/badge/mediapipe-0097A7?style=for-the-badge&logo=google&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/opencv-%235C3EE8.svg?style=for-the-badge&logo=opencv&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
 ![JavaFX](https://img.shields.io/badge/javafx-%23007396.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Maven](https://img.shields.io/badge/maven-%23C71A36.svg?style=for-the-badge&logo=apachemaven&logoColor=white)
@@ -108,10 +123,9 @@
 
 ---
 
-## 📈 Currently Working On
+## 🔎 Currently Looking For
 
-- 📱 Testing the DigiMob Android app on the hospital tablet
-- 🔎 Looking for a bachelor thesis in AI, Machine Learning or Computer Vision (from February 2027)
+- 🎓 A bachelor thesis in Deep Learning, Machine Learning or Computer Vision (from February 2027)
 
 ---
 
@@ -131,13 +145,13 @@ Email: yahiabannour@outlook.fr
 ## Hallo, ich bin Yahia Bannour 👋
 
 🎓 Student der Elektrotechnik und Informationstechnik, Vertiefung Ingenieurinformatik – Hochschule Hannover  
-🤖 Schwerpunkte: KI, Computer Vision & eingebettete Systeme  
+🤖 Schwerpunkte: Machine Learning, Computer Vision & eingebettete Systeme – besonderes Interesse an Deep Learning  
 🚀 Ich baue intelligente Systeme – von eingebetteter Hardware bis zu Desktop- und Mobile-Apps  
 
 ### 🔥 Was ich mache
 
 - Posenerkennung & Computer Vision mit MediaPipe und OpenCV  
-- Machine Learning mit scikit-learn (Regression, Random Forest, Gradient Boosting)  
+- Machine Learning mit scikit-learn und pandas (Regression, Random Forest, Gradient Boosting)  
 - Datenbankmanagementsysteme (DBMS): relational mit MySQL und NoSQL mit MongoDB  
 - Eingebettete Systeme auf dem Raspberry Pi (GPIO, Kamera, systemd)  
 - Desktop-Anwendungen in Python (Tkinter) und Java (JavaFX)  
@@ -148,14 +162,14 @@ Email: yahiabannour@outlook.fr
 ### 🏆 Projekte
 
 - 🏥 **[DigiMob](https://github.com/yahiabannour/digimob/blob/main/README.de.md)** – Reha-Übungs-App für PC (Python) und Android-Tablet (Kotlin): neue Zählalgorithmen für 8 Übungen, Live-Tests mit einer Pflegekraft der MHH, 3D-Anleitungsvideos mit Blender, über 360 automatisierte Tests
+- ⚡ **[Vorhersage der Day-Ahead-Strompreise](https://github.com/yahiabannour/day-ahead-price-prediction/blob/main/README.de.md)** – sagt die 24 Stundenpreise des nächsten Tages mit scikit-learn voraus: im Schnitt 15,3 €/MWh Fehler im ungesehenen Jahr 2025, 53 % besser als die einfache Regel „selbe Stunde letzte Woche“
 - 🧠 **[Patienten-Monitoring mit dem Raspberry Pi](https://github.com/yahiabannour/rpi-patient-monitoring/blob/main/README.de.md)** – Augen-, Mund- und Körpererkennung mit MediaPipe, Bedienung mit einem Taster und RGB-LED, Autostart mit systemd
 - 🎮 **[Gomoku](https://github.com/yahiabannour/gomoku-javafx/blob/main/README.de.md)** – Brettspiel in JavaFX mit Minimax-KI und Alpha-Beta-Pruning, MVC und Strategy-Pattern
-- 📈 **[Funktionsplotter](https://github.com/yahiabannour/python-function-plotter/blob/main/README.de.md)** – 2D-, Parameter-, Bode- und 3D-Plots mit Kurvenanalyse
+- 📈 **[Funktionsplotter](https://github.com/yahiabannour/python-function-plotter/blob/main/README.de.md)** – 2D-, Parameter-, Bode- und 3D-Plots mit Kurvenanalyse, Teamprojekt mit [Firas Mannai](https://github.com/FirasMannai)
 
-### 📈 Aktuell arbeite ich an
+### 🔎 Aktuell suche ich
 
-- 📱 Test der DigiMob-Android-App auf dem Klinik-Tablet
-- 🔎 Suche nach einer Bachelorarbeit in KI, Machine Learning oder Computer Vision (ab Februar 2027)
+- 🎓 Eine Bachelorarbeit in Deep Learning, Machine Learning oder Computer Vision (ab Februar 2027)
 
 ### 📫 Kontakt
 
